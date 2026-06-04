@@ -1,0 +1,61 @@
+12
+Pavarotti;Luciano;12.10.1935;M;tenor
+Callas;Maria;02.12.1923;F;soprano
+Sinatra;Frank;12.12.1915;M;bariton
+Domingo;Placido;21.01.1941;M;tenor
+Fitzgerald;Ella;25.04.1917;F;soprano
+Caruso;Enrico;25.02.1873;M;tenor
+Bartoli;Cecilia;04.06.1966;F;kontralto
+Chaliapin;Feodor;13.02.1873;M;bass
+Holiday;Billie;07.04.1915;F;soprano
+Presley;Elvis;08.01.1935;M;bariton
+Anderson;Marian;27.02.1897;F;kontralto
+Bocelli;Andrea;22.09.1958;M;tenor
+7
+Pushkin;Aleksandr;06.06.1799;M
+Lennon;John;09.10.1940;M
+Dylan;Bob;24.05.1941;M
+Cohen;Leonard;21.09.1934;M
+Mitchell;Joni;07.11.1943;F
+Schiller;Friedrich;10.11.1759;M
+Akhmatova;Anna;23.06.1889;F
+8
+Mozart;Wolfgang;27.01.1756;M
+McCartney;Paul;18.06.1942;M
+Beethoven;Ludwig;17.12.1770;M
+Bach;Johann;31.03.1685;M
+Tchaikovsky;Pyotr;07.05.1840;M
+Verdi;Giuseppe;10.10.1813;M
+Gershwin;George;26.09.1898;M
+Ellington;Duke;29.04.1899;M
+13
+classical;Magic Flute;01.01.1791;soprano + tenor;;0
+popular;Yesterday;01.01.1965;pop;1;1
+popular;My Way;01.01.1969;jazz;;
+classical;Symphony No.9;07.05.1824;bass + soprano + tenor;5;2
+classical;Swan Lake;01.01.1876;soprano;;4
+classical;Requiem;01.01.1791;bass + soprano;;0
+popular;Hallelujah;01.01.1984;pop;3;
+popular;Blowin in the Wind;01.01.1963;rock;2;
+popular;Summertime;01.01.1935;jazz;;6
+popular;Take the A Train;01.01.1939;jazz;;7
+classical;Aida;01.01.1871;soprano + tenor + bass;;5
+popular;Both Sides Now;01.01.1969;rock;4;
+classical;Brandenburg Concerto;01.01.1721;instrumental;;3
+16
+0;0,1;15.05.1990
+1;0;20.06.2000
+2;2;10.10.1970
+3;0,1,7;12.11.1989
+4;6;05.05.2001
+5;7,1;02.11.1985
+6;3;14.03.2008
+7;9;25.07.1965
+8;4;01.08.1957
+8;8;01.09.1936
+9;2;11.11.1962
+10;3,5,1;19.12.1995
+11;4;30.06.1970
+1;9;16.01.1972
+2;11;22.02.2010
+5;10;08.08.1939
